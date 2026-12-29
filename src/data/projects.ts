@@ -1,0 +1,5 @@
+export const projects = [
+{number:'01',title:'Designing complex experiences',category:'UX · PRODUCT · LEADERSHIP',summary:'Estrategia de producto y claridad en experiencias complejas.',kind:'product',status:'Casos de estudio en preparación'},
+{number:'02',title:'Papi Fútbol',category:'DIGITAL PRODUCT · COMMUNITY',summary:'Una plataforma digital para una comunidad de fútbol amateur.',kind:'football',status:'Proyecto en evolución'},
+{number:'03',title:'Cumbre',category:'GAME DESIGN · CREATIVE LAB',summary:'Un videojuego de plataformas ascendente con estética artesanal.',kind:'cumbre',status:'Experimental'},
+{number:'04',title:'Delicias de Anita',category:'BRANDING · CREATIVE DIRECTION',summary:'Identidad visual y comunicación para una marca de pastelería.',kind:'anita',status:'Caso de estudio en preparación'}];
