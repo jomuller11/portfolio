@@ -38,11 +38,11 @@ export const projects = [
     "kind": "product",
     "status": "In development at the time of documentation",
     "group": "professional",
-    "role": "I led the project and visual design, collaborating on the design system and usability testing.",
-    "challenge": "Administrators extracted log data to build their own dashboards because the existing experience lacked depth.",
-    "approach": "Customer interviews, competitive benchmarking, a Figma prototype and usability testing with five internal and external users.",
-    "solution": "Customizable views, deeper insights and exploration of search and export capabilities.",
-    "outcome": "The proposal was well received at a Customer Advisory Meeting. No subsequent performance metrics are documented."
+    "role": "I led the dashboard redesign from discovery through visual design, collaborating on the design system and usability testing.",
+    "challenge": "Identity administrators relied on log files to build their own dashboards. The existing dashboard lacked the depth and flexibility needed by customers with different operational needs.",
+    "approach": "Working with product managers, engineers and customers, we identified the information administrators needed, benchmarked existing solutions and built a Figma prototype. Five internal and external participants with different experience levels completed usability tasks, assessed across three levels of completion.",
+    "solution": "The proposed dashboard introduced customizable widgets and richer data views. Testing surfaced additional needs around sharing, PDF export and searching for user information.",
+    "outcome": "The proposal was well received at a Customer Advisory Meeting and remained in development when documented. Key learnings included the importance of connecting users and devices through the Identity Store and choosing flexible technology to accommodate future needs. No subsequent performance metrics are documented."
   },
   {
     "slug": "papi-futbol",
