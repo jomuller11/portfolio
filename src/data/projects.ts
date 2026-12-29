@@ -8,11 +8,11 @@ export const projects = [
     "kind": "product",
     "status": "In development at the time of documentation",
     "group": "professional",
-    "role": "I led UX for Profile Management, Approval Model, Registration and Login, and collaborated on Plume 2.",
-    "challenge": "Evolve payment experiences while migrating products to a renewed design system.",
-    "approach": "Redesigned foundations, custom components and early feedback from customers and stakeholders.",
-    "solution": "Registration and login with up to two authentication factors, profile management and approval templates based on payment amounts and groups.",
-    "outcome": "Migration to Plume 2 was underway when the case was documented; further user testing was pending."
+    "role": "I was the UX Lead responsible for Profile Management, Approval Model, Registration and Login. Together with the team, I also worked on the new design system.",
+    "challenge": "Convera provides cross-border commercial payments for businesses, educational institutions and financial institutions, as well as foreign exchange payments and currency hedging. The design challenge was to support these complex workflows while evolving the existing product experience.",
+    "approach": "The existing Plume 1 design system borrowed basic components and patterns from Material UI. The GlobalLogic team proposed Plume 2, revamping the foundations with a simplified color palette, spacing, breakpoints, templates, typography and accessibility, alongside components customized for Convera.",
+    "solution": "Registration and login support up to two authentication factors. The Approval Model allows administrators to create payment approval templates with minimum and maximum amounts for different approval groups. Depending on the payment value, approval can require a specific group, more users, or no approval at all.",
+    "outcome": "At the time of documentation, products were being migrated to Plume 2. Early feedback was collected, but further user testing was still pending."
   },
   {
     "slug": "partners-group",
