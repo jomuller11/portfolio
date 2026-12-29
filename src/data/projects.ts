@@ -1,18 +1,18 @@
 export const projects = [
   {
-    "slug": "secureauth",
+    "slug": "convera",
     "number": "01",
-    "title": "SecureAuth — Dashboard redesign",
-    "category": "UX LEADERSHIP · ENTERPRISE UX",
-    "summary": "Redesigning an identity dashboard to provide deeper, customizable insights.",
+    "title": "Convera — Cross-border payments",
+    "category": "UX LEADERSHIP · FINTECH · DESIGN SYSTEM",
+    "summary": "Profile management, payment approvals and authentication for cross-border payments.",
     "kind": "product",
     "status": "In development at the time of documentation",
     "group": "professional",
-    "role": "I led the project and visual design, collaborating on the design system and usability testing.",
-    "challenge": "Administrators extracted log data to build their own dashboards because the existing experience lacked depth.",
-    "approach": "Customer interviews, competitive benchmarking, a Figma prototype and usability testing with five internal and external users.",
-    "solution": "Customizable views, deeper insights and exploration of search and export capabilities.",
-    "outcome": "The proposal was well received at a Customer Advisory Meeting. No subsequent performance metrics are documented."
+    "role": "I led UX for Profile Management, Approval Model, Registration and Login, and collaborated on Plume 2.",
+    "challenge": "Evolve payment experiences while migrating products to a renewed design system.",
+    "approach": "Redesigned foundations, custom components and early feedback from customers and stakeholders.",
+    "solution": "Registration and login with up to two authentication factors, profile management and approval templates based on payment amounts and groups.",
+    "outcome": "Migration to Plume 2 was underway when the case was documented; further user testing was pending."
   },
   {
     "slug": "partners-group",
@@ -30,19 +30,19 @@ export const projects = [
     "outcome": "Flows and screens were delivered in Figma. Adoption metrics are not documented."
   },
   {
-    "slug": "convera",
+    "slug": "secureauth",
     "number": "03",
-    "title": "Convera — Cross-border payments",
-    "category": "UX LEADERSHIP · FINTECH · DESIGN SYSTEM",
-    "summary": "Profile management, payment approvals and authentication for cross-border payments.",
+    "title": "SecureAuth — Dashboard redesign",
+    "category": "UX LEADERSHIP · ENTERPRISE UX",
+    "summary": "Redesigning an identity dashboard to provide deeper, customizable insights.",
     "kind": "product",
     "status": "In development at the time of documentation",
     "group": "professional",
-    "role": "I led UX for Profile Management, Approval Model, Registration and Login, and collaborated on Plume 2.",
-    "challenge": "Evolve payment experiences while migrating products to a renewed design system.",
-    "approach": "Redesigned foundations, custom components and early feedback from customers and stakeholders.",
-    "solution": "Registration and login with up to two authentication factors, profile management and approval templates based on payment amounts and groups.",
-    "outcome": "Migration to Plume 2 was underway when the case was documented; further user testing was pending."
+    "role": "I led the project and visual design, collaborating on the design system and usability testing.",
+    "challenge": "Administrators extracted log data to build their own dashboards because the existing experience lacked depth.",
+    "approach": "Customer interviews, competitive benchmarking, a Figma prototype and usability testing with five internal and external users.",
+    "solution": "Customizable views, deeper insights and exploration of search and export capabilities.",
+    "outcome": "The proposal was well received at a Customer Advisory Meeting. No subsequent performance metrics are documented."
   },
   {
     "slug": "papi-futbol",
