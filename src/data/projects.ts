@@ -77,16 +77,16 @@ export const projects = [
   {
     "slug": "delicias-de-anita",
     "number": "06",
-    "title": "Delicias de Anita",
+    "title": "Delicias de Anita — A brand made with care",
     "category": "BRANDING · CREATIVE DIRECTION",
     "summary": "Visual identity and communication for an artisan bakery.",
     "kind": "anita",
-    "status": "Case study in preparation",
+    "status": "Ongoing brand development",
     "group": "independent",
-    "role": "Creative direction and brand application.",
-    "challenge": "Maintain a recognizable identity across communication formats.",
-    "approach": "Apply the brand kit consistently while preserving the original logo.",
-    "solution": "Social media assets, workshop promotions, YouTube branding and display concepts.",
-    "outcome": "Selection of original assets and case documentation are pending."
+    "role": "I directed the visual communication and AI-assisted creative exploration for an artisan bakery, reviewing each application against its existing brand identity.",
+    "challenge": "Build a recognizable visual language across everyday product photography, seasonal promotions and physical touchpoints without altering the established logo.",
+    "approach": "Use the existing brand kit as the foundation, with lime-green accents, restrained layouts and product-led imagery. Preserve the original logo artwork and typography; omit contact details from editorial applications.",
+    "solution": "Developed social media stories and posts, Christmas workshop promotions, YouTube channel branding and exploratory refrigerated display graphics.",
+    "outcome": "A growing collection of brand applications and creative concepts. Commercial performance and the implementation of physical display concepts have not been measured or verified."
   }
 ];
