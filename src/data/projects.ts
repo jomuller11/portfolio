@@ -54,10 +54,10 @@ export const projects = [
     "status": "Live · first full season in 2027",
     "group": "independent",
     "role": "As tournament organizer, I defined rules, priorities and publication decisions. Claude produced code, database, design and documentation.",
-    "challenge": "Registration, team drafting, fixtures, results and discipline were managed manually or in separate tools.",
-    "approach": "Translate tournament rules into software, migrate historical data and validate cup pairings.",
-    "solution": "An installable public website and a private administration panel covering the tournament lifecycle, with distinct user roles.",
-    "outcome": "264 matches published, 1,265 goals recorded, 384 registrations imported and 36/36 cup pairings correct in testing. Operational time savings remain to be measured in 2027."
+    "challenge": "A community football tournament with 24 teams, 22 matchdays and four pitches relied on spreadsheets and manual coordination for registration, drafting, fixtures, results and discipline. Historical information was fragmented.",
+    "approach": "I translated tournament rules into product requirements and worked with Claude to build and validate the platform. Development began on December 1, 2026; the admin panel was online on December 2, major features were working by December 11, and the design system was documented on December 18. We imported historical data and tested cup pairings.",
+    "solution": "The public mobile-first PWA includes fixtures, standings, cup brackets, team and player profiles, and a hall of fame. The private administration panel supports registration confirmation, a timed snake draft, balanced scheduling, rain rescheduling, player-level results, suspensions and team swaps. Access is differentiated by role.",
+    "outcome": "At the December 2026 documentation milestone, 264 matches had been published, 1,265 goals recorded, 384 registrations imported and 36 of 36 cup pairings passed testing. The first full live season is planned for 2027; operational time savings have not yet been measured."
   },
   {
     "slug": "cumbre",
