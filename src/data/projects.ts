@@ -62,17 +62,17 @@ export const projects = [
   {
     "slug": "cumbre",
     "number": "05",
-    "title": "Cumbre",
+    "title": "Cumbre — A handcrafted platform adventure",
     "category": "GAME DESIGN · CREATIVE TECHNOLOGY",
-    "summary": "An upward-scrolling platform game with a handcrafted aesthetic.",
+    "summary": "An upward-scrolling platform game exploring seed-powered movement, handcrafted worlds and competitive play.",
     "kind": "cumbre",
     "status": "Experimental",
     "group": "independent",
-    "role": "Creative exploration and design direction.",
-    "challenge": "Create a platform game with a distinctive identity.",
-    "approach": "Explore 2.5D art direction, environments, characters and gameplay mechanics.",
-    "solution": "Seed-generated platforms, distinctive enemies and bosses.",
-    "outcome": "Visual documentation and gameplay showcase are pending."
+    "role": "I defined the creative direction, gameplay concepts and visual experience through iterative AI-assisted exploration.",
+    "challenge": "Reimagine the upward-scrolling platform genre with a distinct visual identity, readable gameplay and environments that feel individually crafted.",
+    "approach": "Inspired by Rainbow Islands, I explored a 2.5D aesthetic combining tactile materials, pastel environments and expressive characters. Iterations focused on character readability, environmental variety, interface integration and feedback.",
+    "solution": "The design explores seed-generated platforms, enemies defeated by jumping, distinct level guardians, boss encounters, a world map and thematic victory celebrations. Competitive two-player play is a design goal.",
+    "outcome": "An experimental game project. Gameplay balance, mobile controls and the final audiovisual experience remain to be validated; no player testing metrics are documented."
   },
   {
     "slug": "delicias-de-anita",
